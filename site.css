@@ -535,3 +535,20 @@ footer .fcol.links a:hover { color: #fff; text-decoration: underline; }
 .chapters .nav-btn:disabled { color: var(--ink-3); border-color: var(--line); cursor: default; }
 .chapters-hint { margin-top: 8px; font-size: 12.5px; color: var(--ink-3); }
 .chapters-hint kbd { font: 500 11.5px var(--mono); background: var(--paper); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; }
+
+/* Legal pages (privacy.html, terms.html). The text is shared word for word with
+   pcibio.com's privacy and terms pages; keep the two in step. */
+.edu-body.legal-doc { gap: 36px; }
+.legal-summary { background: var(--paper); border-left: 4px solid var(--teal); border-radius: 0 var(--r) var(--r) 0; padding: 16px 20px; box-shadow: var(--shadow); max-width: 72ch; }
+.legal-summary-title { font-weight: 600; color: var(--navy); }
+.legal-summary ul, .legal-doc section ul { list-style: disc; padding-left: 1.25rem; margin-top: 10px; max-width: 72ch; color: var(--ink-2); }
+.legal-summary li, .legal-doc section li { margin-top: 6px; }
+.legal-toc { border: 1px solid var(--line); border-radius: var(--r); background: var(--paper); padding: 14px 18px; font-size: 14.5px; max-width: 72ch; }
+.legal-toc > p { font: 600 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+.legal-toc ol { list-style: decimal; padding-left: 1.4rem; margin-top: 8px; columns: 2; column-gap: 28px; }
+.legal-toc li { margin-top: 3px; break-inside: avoid; }
+@media (max-width: 560px) { .legal-toc ol { columns: 1; } }
+.legal-doc section { scroll-margin-top: calc(80px + env(safe-area-inset-top, 0px)); }
+.legal-doc section h2 { font-size: 1.3rem; }
+.legal-doc h2 .legal-num { color: var(--ink-3); font-weight: 600; }
+.legal-doc section b { color: var(--ink); }
