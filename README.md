@@ -7,7 +7,7 @@ Static site, served by Vercel from the `main` branch of this repository. No buil
   `robots.txt` and the rendered demo video under `video/`.
 - Pages: Overview (`index.html`), Platform (`platform.html`, with the demo video and chapters), Safety & data
   (`trust.html`), Education (`education.html` + `learn-p53`, `learn-mmr`, `learn-controls`, `learn-ai`, `learn-cases`),
-  Start a pilot (`pilot.html`), Privacy & terms (`privacy.html`), `404.html`.
+  Start a pilot (`pilot.html`), Privacy Policy (`privacy.html`), Terms of Use (`terms.html`), `404.html`.
 - `vercel.json`: clean URLs (`/platform`, not `/platform.html`), redirects from the previous site's `/education/...`,
   `/research/...`, `/login` and `/register` URLs, security headers (CSP allows only this origin; fonts are self-hosted),
   revalidate-on-visit caching for pages and images, one-year caching for the font files.
